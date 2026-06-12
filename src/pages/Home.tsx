@@ -78,13 +78,16 @@ export default function Home() {
 
           <div className="relative animate-float">
             <div className="absolute inset-0 -m-4 rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-brand-dark/20 blur-2xl" />
-            <div className="relative rounded-[2rem] overflow-hidden bg-white shadow-2xl ring-1 ring-slate-200">
-              <img
-                src="/images/profile.png"
-                alt="Arjun Mehta"
-                className="w-full h-full object-cover"
-                onError={(e: any) => { e.currentTarget.style.display = 'none'; }}
-              />
+            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-[4/5] grid place-items-center">
+              <div className="text-center px-6">
+                <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-brand to-brand-dark grid place-items-center text-white text-5xl font-bold shadow-xl">
+                  AM
+                </div>
+                <p className="mt-6 text-ink font-semibold">Add your photo</p>
+                <p className="mt-1 text-xs text-ink-soft max-w-[16rem] mx-auto">
+                  Drop an image at <code className="bg-white px-1.5 py-0.5 rounded">public/images/profile.png</code> to replace this placeholder.
+                </p>
+              </div>
             </div>
             <div className="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-xl border border-slate-100 px-4 py-3 flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-green-100 grid place-items-center">
@@ -108,8 +111,62 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ABOUT ME PREVIEW */}
+      <section className="py-20 md:py-28 bg-white">
+        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+          <div className="relative order-2 md:order-1">
+            <div className="absolute inset-0 -m-3 rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-brand-dark/20 blur-2xl" />
+            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-square grid place-items-center">
+              <div className="text-center px-6">
+                <div className="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-brand to-brand-dark grid place-items-center text-white text-4xl font-bold shadow-xl">
+                  AM
+                </div>
+                <p className="mt-5 text-ink font-semibold">Your photo goes here</p>
+                <p className="mt-1 text-xs text-ink-soft">Save as <code className="bg-white px-1.5 py-0.5 rounded">public/images/profile.png</code></p>
+              </div>
+            </div>
+          </div>
+          <div className="order-1 md:order-2">
+            <p className="text-xs font-semibold tracking-widest text-brand uppercase mb-3">About Me</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-ink leading-tight">
+              A strategist who loves turning ambiguity into action.
+            </h2>
+            <p className="mt-5 text-ink-soft leading-relaxed">
+              I'm Arjun — a business consultant and product strategist with 12+ years
+              of experience partnering with founders, executives, and teams across
+              SaaS, fintech, and consumer brands. I believe the best strategies are
+              the ones that actually ship.
+            </p>
+            <p className="mt-4 text-ink-soft leading-relaxed">
+              My work blends sharp analytical thinking with a deep respect for the
+              people doing the work. Whether it's a 90-day repositioning sprint or a
+              long-term growth engagement, I bring clarity, focus, and a bias for
+              outcomes.
+            </p>
+            <ul className="mt-6 space-y-2">
+              {[
+                'Advised 40+ founders from pre-seed to Series C',
+                'Led product strategy through 5x revenue growth',
+                'Writer & speaker on strategy and product craft',
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-ink-soft">
+                  <CheckCircle2 className="text-brand mt-0.5 shrink-0" size={18} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              to="/about"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink text-white px-6 py-3 text-sm font-semibold hover:bg-brand transition-colors"
+            >
+              Read My Full Story <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* STATS */}
-      <section className="border-y border-slate-100 bg-white">
+      <section className="border-y border-slate-100 bg-slate-50">
         <div className="max-w-6xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((s) => (
             <div key={s.label} className="text-center">
