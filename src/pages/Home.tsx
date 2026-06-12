@@ -78,16 +78,12 @@ export default function Home() {
 
           <div className="relative animate-float">
             <div className="absolute inset-0 -m-4 rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-brand-dark/20 blur-2xl" />
-            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-[4/5] grid place-items-center">
-              <div className="text-center px-6">
-                <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-brand to-brand-dark grid place-items-center text-white text-5xl font-bold shadow-xl">
-                  AM
-                </div>
-                <p className="mt-6 text-ink font-semibold">Add your photo</p>
-                <p className="mt-1 text-xs text-ink-soft max-w-[16rem] mx-auto">
-                  Drop an image at <code className="bg-white px-1.5 py-0.5 rounded">public/images/profile.png</code> to replace this placeholder.
-                </p>
-              </div>
+            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-[4/5]">
+              <img
+                src="/images/profile.png"
+                alt="Arjun Mehta"
+                className="w-full h-full object-cover"
+              />
             </div>
             <div className="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-xl border border-slate-100 px-4 py-3 flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-green-100 grid place-items-center">
@@ -116,14 +112,12 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
           <div className="relative order-2 md:order-1">
             <div className="absolute inset-0 -m-3 rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-brand-dark/20 blur-2xl" />
-            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-square grid place-items-center">
-              <div className="text-center px-6">
-                <div className="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-brand to-brand-dark grid place-items-center text-white text-4xl font-bold shadow-xl">
-                  AM
-                </div>
-                <p className="mt-5 text-ink font-semibold">Your photo goes here</p>
-                <p className="mt-1 text-xs text-ink-soft">Save as <code className="bg-white px-1.5 py-0.5 rounded">public/images/profile.png</code></p>
-              </div>
+            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-square">
+              <img
+                src="/images/profile.png"
+                alt="Arjun Mehta"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
           <div className="order-1 md:order-2">

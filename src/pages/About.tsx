@@ -38,16 +38,12 @@ export default function About() {
           </div>
           <div className="relative">
             <div className="absolute inset-0 -m-3 rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-brand-dark/20 blur-2xl" />
-            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-[4/5] grid place-items-center">
-              <div className="text-center px-6">
-                <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-brand to-brand-dark grid place-items-center text-white text-5xl font-bold shadow-xl">
-                  AM
-                </div>
-                <p className="mt-6 text-ink font-semibold">Add your photo here</p>
-                <p className="mt-1 text-xs text-ink-soft max-w-[18rem] mx-auto">
-                  Save your picture as <code className="bg-white px-1.5 py-0.5 rounded">public/images/profile.png</code> and it will appear automatically.
-                </p>
-              </div>
+            <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 shadow-2xl ring-1 ring-slate-200 aspect-[4/5]">
+              <img
+                src="/images/profile.png"
+                alt="Arjun Mehta"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
